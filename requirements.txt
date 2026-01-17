@@ -1,0 +1,23 @@
+annotated-doc==0.0.4
+annotated-types==0.7.0
+anyio==4.12.0
+click==8.3.1
+colorama==0.4.6
+customtkinter==5.2.2
+darkdetect==0.8.0
+fastapi==0.128.0
+h11==0.16.0
+idna==3.11
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+packaging==25.0
+pydantic==2.12.5
+pydantic_core==2.41.5
+python-multipart==0.0.21
+starlette==0.50.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+uvicorn==0.40.0
+
+venv\Scripts\activate
+uvicorn main:app --reload
